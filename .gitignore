@@ -1,0 +1,8 @@
+# Upload folder (foto profil user, tidak perlu di-commit)
+uploads/profil/*
+!uploads/profil/.gitkeep
+
+# XAMPP / sistem
+*.log
+.DS_Store
+Thumbs.db
